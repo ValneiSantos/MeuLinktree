@@ -1,0 +1,35 @@
+﻿@{
+    Layout = null;
+}
+
+@model List<MeuLinktree.Models.LinkItem>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valnei Santos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/linktree.css" />
+</head>
+<body>
+    <div class="container">
+
+        <div class="avatar-wrapper">
+            <img src="~/images/Linux.jpg" alt="Avatar" />
+        </div>
+
+        <h1>Valnei Santos</h1>
+        <p class="bio">Projetos em Tecnologia</p>
+
+        @foreach (var link in Model)
+        {
+            <a class="link-btn" href="@link.Url" target="_blank">
+                @link.Icone &nbsp; @link.Titulo
+            </a>
+        }
+
+    </div>
+</body>
+</html>
